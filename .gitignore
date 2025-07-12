@@ -1,0 +1,64 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# PyInstaller
+*.manifest
+*.spec
+
+# mypy
+.mypy_cache/
+
+# profiling
+.prof
+
+# Pyre
+.pyre/
+
+# Rope
+.ropeproject/
+
+# PyCharm
+.idea/
+
+# Copied external packages
+**/torch_geometric/
+**/torch/
+**/tqdm/
+**/transformers/
+**/numpy/
+**/sklearn/
+**/scipy/
+**/typing_extensions/
+**/numba/
+**/*.dist-info/
