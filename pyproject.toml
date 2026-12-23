@@ -1,0 +1,13 @@
+[tool.ruff]
+target-version = "py310"
+line-length = 100
+# 주최 측 검사기는 받은 그대로 둔다.
+extend-exclude = ["contest"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.ruff.lint.per-file-ignores]
+# 탐색기는 성적을 잰 코드와 같게 두려고 동작에 영향이 없는 규칙만 적용한다.
+"solver/engines/*" = ["B", "E731"]
+"solver/methods/*" = ["B", "E731"]
